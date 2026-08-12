@@ -46,7 +46,7 @@ function FlashCards () {
   const [selectedId, setSelectedId] = useState(null);
 
 function handleClick (id) {
-  setSelectedId(id == selected ? id : null);
+  setSelectedId(id !== selectedId ? id : null);
 }
 
   return (
